@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\pkr\\lab3.9pr\\lab3.9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18702CDE-E0E1-4D43-902F-D0A1B94B6EB6}|lab3.9.vcxproj|D:\\university\\pkr\\lab3.9pr\\lab3.9\\lab3.9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{18702CDE-E0E1-4D43-902F-D0A1B94B6EB6}|lab3.9.vcxproj|solutionrelative:lab3.9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF13E0BB-9C19-415E-8112-074EC24239CF}|..\\UnitTest1\\UnitTest1.vcxproj|D:\\university\\pkr\\lab3.9pr\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "D:\\university\\pkr\\lab3.9pr\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "D:\\university\\pkr\\lab3.9pr\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-18T15:16:55.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab3.9.cpp",
+              "DocumentMoniker": "D:\\university\\pkr\\lab3.9pr\\lab3.9\\lab3.9.cpp",
+              "RelativeDocumentMoniker": "lab3.9.cpp",
+              "ToolTip": "D:\\university\\pkr\\lab3.9pr\\lab3.9\\lab3.9.cpp",
+              "RelativeToolTip": "lab3.9.cpp",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-18T12:07:06.044Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
